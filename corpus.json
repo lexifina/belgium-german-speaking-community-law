@@ -1,0 +1,21 @@
+{
+ "corpus": "be/german-speaking-community/acts",
+ "path": "belgium/german-speaking-community/acts",
+ "acts": 9,
+ "future_branch": "zukunft",
+ "publisher": "Parlament der Deutschsprachigen Gemeinschaft (Rechtsgrundlagen der Deutschsprachigen Gemeinschaft, 9. Auflage, August 2026)",
+ "name": "German-speaking Community of Belgium",
+ "code": "BE-DG",
+ "language": "de",
+ "coverage": "9 acts, 9 dated versions from 2014-07-01 to 2026-01-01; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2014-07-01",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Parlament der Deutschsprachigen Gemeinschaft (Rechtsgrundlagen der Deutschsprachigen Gemeinschaft, 9. Auflage, August 2026).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
+ }
+}
